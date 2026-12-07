@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-17",
+  "added_photo_count": 34,
+  "added_products": 27,
+  "skipped": [
+    {
+      "source": "Photo/WhatsApp Image 2026-11-08 at 16.18.31 (3).jpeg",
+      "reason": "Повтор снимка Photo/WhatsApp Image 2026-11-08 at 16.18.30 (1).jpeg с другой подписью"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-08 at 16.18.31 (4).jpeg",
+      "reason": "Повтор снимка Photo/WhatsApp Image 2026-11-08 at 16.18.30 (2).jpeg с другой подписью"
+    }
+  ],
+  "photos": [
+    {
+      "source": "Photo/WhatsApp Image 2026-11-08 at 16.18.30 (1).jpeg",
+      "asset": "dist/assets/products/photo-1006.jpeg",
+      "sha256": "e5b53d5586920122202ab4531561cd54f5c6902af1ca177a71b1b658792c3f47",
+      "product_id": 201,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-08 at 16.18.30 (2).jpeg",
+      "asset": "dist/assets/products/photo-1007.jpeg",
+      "sha256": "c2f3c96c5ece9743e5879f4fd10aa89cb8785e0ba5399c45742e1d8b99b344e3",
+      "product_id": 202,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.03 (2).jpeg",
+      "asset": "dist/assets/products/photo-1029.jpeg",
+      "sha256": "e84972f4e417b0a33a420062be4d8233101a604f5bfb76a3f044516ca76a02c6",
+      "product_id": 203,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-08 at 16.18.30.jpeg",
+      "asset": "dist/assets/products/photo-1008.jpeg",
+      "sha256": "088fa01f903d55d5eb492cacd6a2c25715c276e699c967a9bf06473d9f385440",
+      "product_id": 203,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-08 at 16.18.31 (1).jpeg",
+      "asset": "dist/assets/products/photo-1009.jpeg",
+      "sha256": "dad731519cacf99118a61a5408ffcd177c3ff049f97902e2f3d0b63f3992220a",
+      "product_id": 204,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-08 at 16.18.31 (2).jpeg",
+      "asset": "dist/assets/products/photo-1010.jpeg",
+      "sha256": "53e6db897bb2e2f837c1755c0353c1f6f1f3c4f8522c699f2f218248cadf0e35",
+      "product_id": 205,
+      "category": "Электрокачели и шезлонги"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-08 at 16.18.31.jpeg",
+      "asset": "dist/assets/products/photo-1013.jpeg",
+      "sha256": "0180c9399831539b79f1275e8520c3467e3b89ff3c5dadbc610617e5dd229007",
+      "product_id": 206,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-08 at 16.20.07.jpeg",
+      "asset": "dist/assets/products/photo-1014.jpeg",
+      "sha256": "99ea1bad81e003efb785ee63c2af827817bf3b9bf352aee4b89f15d61670052c",
+      "product_id": 207,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.01.jpeg",
+      "asset": "dist/assets/products/photo-1022.jpeg",
+      "sha256": "a1160c4915a198459a48c50eb116b2d1489992c761faf4808f172ef8320fa564",
+      "product_id": 208,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.00 (1).jpeg",
+      "asset": "dist/assets/products/photo-1015.jpeg",
+      "sha256": "59e54777683a4731d6ff6e53c2aeb82e97767001973d7fa6160d8a6cc18cdc2a",
+      "product_id": 208,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.00.jpeg",
+      "asset": "dist/assets/products/photo-1016.jpeg",
+      "sha256": "7d0824ff09301e6ae65c8dabe47f997a3b955f2e1e931fd6f8fb08364de99d8f",
+      "product_id": 208,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.01 (1).jpeg",
+      "asset": "dist/assets/products/photo-1017.jpeg",
+      "sha256": "648b55dac6b1c791ca5b4957d7145f1834c88eed62547da077da2220a38ff5cc",
+      "product_id": 209,
+      "category": "Ходунки"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.01 (2).jpeg",
+      "asset": "dist/assets/products/photo-1018.jpeg",
+      "sha256": "87d2220f51b75e3eb3b2c779a86bab557c7990f5d234e37f0e0c3a989e648cb4",
+      "product_id": 210,
+      "category": "Велосипеды"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.01 (3).jpeg",
+      "asset": "dist/assets/products/photo-1019.jpeg",
+      "sha256": "441c7e01e45aec1b89c79ca947d72b990d92cc980cb7da76f9f564c35110e9e5",
+      "product_id": 210,
+      "category": "Велосипеды"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.01 (4).jpeg",
+      "asset": "dist/assets/products/photo-1020.jpeg",
+      "sha256": "8d5ab78baed854deca6e877696f837bf54c4b39a4810607f82470661a129526b",
+      "product_id": 210,
+      "category": "Велосипеды"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.01 (5).jpeg",
+      "asset": "dist/assets/products/photo-1021.jpeg",
+      "sha256": "9d6829ac825dcc55c6b078119aaf8a39eb787eec9c06799911abbd7f0a919f4d",
+      "product_id": 211,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.02 (1).jpeg",
+      "asset": "dist/assets/products/photo-1023.jpeg",
+      "sha256": "79d4dbac15fa64102d3638b151987cd6030c59ef52b64824c98fc2d396bbb679",
+      "product_id": 212,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.02 (2).jpeg",
+      "asset": "dist/assets/products/photo-1024.jpeg",
+      "sha256": "21333f6717d0f068001bdd3d72671e4e15b6f5ca25e53285c953cda0f9e17276",
+      "product_id": 213,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.02 (3).jpeg",
+      "asset": "dist/assets/products/photo-1025.jpeg",
+      "sha256": "f4e36853c9a4310a2a10d9d65af2bcb11acf4bb3a126096902d67469d0ac441c",
+      "product_id": 214,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.02 (4).jpeg",
+      "asset": "dist/assets/products/photo-1026.jpeg",
+      "sha256": "008fecf6ebe9bbe6260f48d11e85b301d6fbe55e0e6434295879d9bcb8c3a818",
+      "product_id": 215,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.02.jpeg",
+      "asset": "dist/assets/products/photo-1027.jpeg",
+      "sha256": "cb3a9086a989cf7050528a283f7ce3f1928312b9b6c107017661dbbf68e16903",
+      "product_id": 216,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.03 (1).jpeg",
+      "asset": "dist/assets/products/photo-1028.jpeg",
+      "sha256": "14e3b3d300b22fe9771430b001ca58873ee9e8663adc8dd79a163dad03132d1f",
+      "product_id": 217,
+      "category": "Кроватки и мебель"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.03 (3).jpeg",
+      "asset": "dist/assets/products/photo-1030.jpeg",
+      "sha256": "6cf2161ed04d25ed3cab5f125db0e81ffd1bea9223bf8d90ad09e1d96f84492e",
+      "product_id": 218,
+      "category": "Стульчики для кормления"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.03 (4).jpeg",
+      "asset": "dist/assets/products/photo-1031.jpeg",
+      "sha256": "39713a488f1c0147285c12336f544d6a197acc51ea739996bd24f40e5138bdab",
+      "product_id": 219,
+      "category": "Ходунки"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.03 (5).jpeg",
+      "asset": "dist/assets/products/photo-1032.jpeg",
+      "sha256": "77bbe0b7e7adf0a59eaf6c47f3c32d3adbebf427d8b0b0294b5819e3407a7389",
+      "product_id": 220,
+      "category": "Коляски"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.03.jpeg",
+      "asset": "dist/assets/products/photo-1033.jpeg",
+      "sha256": "0d7a3ff2294ebe671d6fdbe2e1b68f570c6df8653128014ffa9a00b5e69b585c",
+      "product_id": 221,
+      "category": "Купание и гигиена"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.04 (1).jpeg",
+      "asset": "dist/assets/products/photo-1034.jpeg",
+      "sha256": "c0252405a747ef07641ee231f8f849edf41f72631cbe1ed5ee1cbf64748536e1",
+      "product_id": 222,
+      "category": "Купание и гигиена"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.04.jpeg",
+      "asset": "dist/assets/products/photo-1037.jpeg",
+      "sha256": "0c70b29d094f464c1416fefad01487c6e6356e31ade5c633c3d15a72b8cb34c2",
+      "product_id": 222,
+      "category": "Купание и гигиена"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.04 (2).jpeg",
+      "asset": "dist/assets/products/photo-1035.jpeg",
+      "sha256": "a196f911f5c28ad9dda5c07745250e60246b591d0f355b65b26641a83267623a",
+      "product_id": 223,
+      "category": "Купание и гигиена"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.04 (3).jpeg",
+      "asset": "dist/assets/products/photo-1036.jpeg",
+      "sha256": "2c53d95ccd17ce490e9b841be6a85247cb2af3870098998fc2039cb48077f41f",
+      "product_id": 223,
+      "category": "Купание и гигиена"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.05 (1).jpeg",
+      "asset": "dist/assets/products/photo-1038.jpeg",
+      "sha256": "d481a775fa5d3b2e090d371e8d8352e9283faef8f32380022d1fd1f25251362d",
+      "product_id": 224,
+      "category": "Купание и гигиена"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.05 (2).jpeg",
+      "asset": "dist/assets/products/photo-1039.jpeg",
+      "sha256": "c0ebfcf2356f1fd8f812c42ab5673791081b136850a9929c94ebf803db07fbd7",
+      "product_id": 225,
+      "category": "Коляски"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.05 (3).jpeg",
+      "asset": "dist/assets/products/photo-1040.jpeg",
+      "sha256": "7a12afacea41d6e10879f90d1de989c4a052e26b9044c47ad1557d848748e66e",
+      "product_id": 226,
+      "category": "Коляски"
+    },
+    {
+      "source": "Photo/WhatsApp Image 2026-11-16 at 16.57.05.jpeg",
+      "asset": "dist/assets/products/photo-1041.jpeg",
+      "sha256": "1d3680e957bca11d4ac69aaec357e2a923bbd9348beaab9d73d3bd0bf84dc3d6",
+      "product_id": 227,
+      "category": "Купание и гигиена"
+    }
+  ]
+}
